@@ -201,7 +201,7 @@ writeCache = function() {
 if (file_exists("llwlcache.dat")) {
     // a user has already logged in before:
     var buffer_ = buffer_load("llwlcache.dat");
-    var json_ = json_parse(buffer_read(buff_, buffer_string));
+    var json_ = json_parse(buffer_read(buffer_, buffer_string));
     buffer_delete(buffer_);
     sessionToken = json_.token;
     whitelabelSessionToken = json_.wltoken;
