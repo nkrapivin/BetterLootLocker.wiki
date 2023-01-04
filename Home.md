@@ -47,7 +47,7 @@ ll
 // we are done, now we can try calling API methods
 
 // -- suppose we have logged in:
-bll
+ll
 .setSessionToken(obtained_session_token_goes_here);
 // now you can call other methods
 ```
